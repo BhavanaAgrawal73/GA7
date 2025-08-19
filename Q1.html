@@ -1,0 +1,124 @@
+Create an Interactive Technical Report with RevealJS
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Q1 FY25 – Quarterly Earnings Report</title>
+  <!-- Reveal.js core & theme -->
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/reveal.css">
+  <link rel="stylesheet" href="https://unpkg.com/reveal.js/dist/theme/black.css" id="theme">
+  <!-- Code syntax highlighting -->
+  <link rel="stylesheet" href="https://unpkg.com/highlight.js/styles/atom-one-dark.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* Optional tweaks */
+    .slides section {
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Title Slide -->
+    <section>
+      <h1>Q2&nbsp;FY&nbsp;2025</h1>
+      <h3>Quarterly Earnings Report</h3>
+      Technical Consultant<br/>
+      <a href="mailto:21f2000670@ds.study.iitm.ac.in">21f2000670@ds.study.iitm.ac.in</a></p>
+      <aside class="notes">
+        Welcome the stakeholders and introduce the purpose of today's presentation.
+      </aside>
+    </section>
+
+    <!-- Agenda with fragments -->
+    <section>
+      <h2>Agenda</h2>
+      <ul>
+        <li class="fragment">Financial Highlights</li>
+        <li class="fragment">Key Ratios &amp; Formulas</li>
+        <li class="fragment">Tech Stack &amp; Automation</li>
+        <li class="fragment">Outlook</li>
+      </ul>
+      <aside class="notes">Walk through what we'll cover; each bullet will appear progressively.</aside>
+    </section>
+
+    <!-- Markdown-powered slide -->
+    <section data-markdown>
+      <textarea data-template">
+## Revenue Breakdown (Markdown Slide)
+| Segment | Q1 FY24 | Q1 FY25 | YoY Growth |
+|---------|-----------:|-----------:|-----------:|
+| Retail Banking | $1.2B | $1.45B | **+20.8%** |
+| Corporate Banking | $0.9B | $1.05B | **+16.7%** |
+| Wealth Management | $0.4B | $0.50B | **+25.0%** |
+
+*Retail banking continues to lead the growth trajectory.*
+      </textarea>
+      <aside class="notes">Demonstrate markdown support with an in‑slide table.</aside>
+    </section>
+
+    <!-- MathJax formulas -->
+    <section>
+      <h2>Return on Equity (ROE)</h2>
+      <p>\[ ROE = \frac{\text{Net&nbsp;Income}}{\text{Average&nbsp;Shareholders'&nbsp;Equity}} \]</p>
+      <p>For Q2 FY25: \[ \frac{\$820\text{M}}{\$6.8\text{B}} = 12.1\% \]</p>
+      <aside class="notes">
+        Explain how ROE is calculated using MathJax and discuss the improvement over last quarter.
+      </aside>
+    </section>
+
+    <!-- Code with syntax highlighting -->
+    <section>
+      <h2>EPS Calculation – Python</h2>
+      <pre><code class="language-python" data-line-numbers>
+# Earnings Per Share (EPS) helper
+
+def earnings_per_share(net_income, shares_outstanding):
+    """Basic EPS calculation"""
+    return net_income / shares_outstanding
+
+# Q2 FY25 figures
+eps_q2_2025 = earnings_per_share(820_000_000, 160_000_000)
+print(f"EPS (Q2 FY25): ${eps_q2_2025:.2f}")
+      </code></pre>
+      <aside class="notes">
+        Highlight how internal tooling uses Python to automate KPI calculations.
+      </aside>
+    </section>
+
+    <!-- Closing slide -->
+    <section>
+      <h2>Thank&nbsp;You</h2>
+      <p>Questions&nbsp;&amp;&nbsp;Discussion</p>
+      <aside class="notes">Open the floor for questions.</aside>
+    </section>
+
+  </div>
+</div>
+
+<!-- Reveal.js core -->
+<script src="https://unpkg.com/reveal.js/dist/reveal.js"></script>
+<!-- Plugin scripts -->
+<script src="https://unpkg.com/reveal.js/plugin/markdown/markdown.js"></script>
+<script src="https://unpkg.com/reveal.js/plugin/highlight/highlight.js"></script>
+<script src="https://unpkg.com/reveal.js/plugin/notes/notes.js"></script>
+<script src="https://unpkg.com/reveal.js/plugin/math/math.js"></script>
+
+<script>
+  Reveal.initialize({
+    hash: true,
+    slideNumber: true,
+    plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealMath.MathJax2 ],
+    math: {
+      mathjax: "https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js",
+      config: "TeX-AMS_HTML-full"
+    }
+  });
+</script>
+
+</body>
+</html>
